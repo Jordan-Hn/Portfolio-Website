@@ -230,7 +230,8 @@ p+p{margin-top:0.95rem;}
   h2{margin-bottom:9pt;break-after:avoid;}
   p+p{margin-top:8pt;}
   .entry+.entry{margin-top:12pt;padding-top:12pt;}
-  #experience .entry+.entry{margin-top:8pt;padding-top:8pt;}
+  #experience{margin-top:8pt;padding-top:8pt;}
+  #experience .entry+.entry{margin-top:6pt;padding-top:6pt;}
   #experience .entry li+li{margin-top:3pt;}
   .entry,.skills div{break-inside:avoid;}
   .entry-body h3{font-size:11pt;}
